@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+#app-container {
+    display: flex;
+    flex-direction: column;
+    margin: 3em auto;
+    max-width: 34.375em;
+    max-height: 34.375em;
+    box-shadow: 1px 1px 12px 12px #9CA3AF, 1px 1px 10px 10px #9CA3AF;
+}
+
+header {
+    grid-area: head;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+header > input,
+header > select,
+header > button {
+    height: 2.65rem;
+    border-style: none;
+       
+}
+
+header > select,
+header > button {
+    border: 1px solid #9CA3AF;
+    border-radius: 4px;
+}
+
+
+header > input {
+    width: 3.81rem;
+}
+
+header > select {
+    width: 19.5rem;
+    padding-left: .8rem;
+}
+
+header > button {
+    width: 7.68rem;
+    background-color: white;
+    font-size: .76rem;
+    padding: .5rem;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-area: main;
+}
+
+.hex-value {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2rem;
+    padding: .5rem 0;
+}
+
+.color-column {
+    height: 20em;
+}
+
+#color-one {
+    background-color: #393636;
+}
+
+#color-two {
+    background-color: #544E4E;
+}
+
+#color-three {
+    background-color: #706666;
+}
+
+#color-four {
+    background-color: #8B7D7D;
+}
+
+#color-five {
+    background-color: #A49797;
+}

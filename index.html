@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body>
+        <div id="app-container">
+            
+            <header>
+                <label for="color-picker"></label>
+                <input id="color-picker" type="color" required/>
+                <select name="modes" id="modes" aria-label="choose a color scheme mode">
+                    <option value="monochrome">monochrome</option>
+                    <option value="monochrome-dark">monochrome-dark</option>
+                    <option value="monochrome-light">monochrome-light</option>
+                    <option value="analogic">analogic</option>
+                    <option value="complement">complement</option>
+                    <option value="analogic-complement">analogic-complement</option>
+                    <option value="triad">triad</option>
+                    <option value="quad">quad</option>
+                </select>
+                <button id="get-scheme-btn">Get color scheme</button>
+            </header>
+            
+            <main>
+                <div class="column" id="column-one">
+                    <div class="color-column" id="color-one"></div>
+                    <div class="hex-value" id="hex-value-one"></div>
+                </div>
+                <div class="column" id="column-two">
+                    <div class="color-column" id="color-two"></div>
+                    <div class="hex-value" id="hex-value-two"></div>
+                </div>
+                <div class="column" id="column-three">
+                    <div class="color-column" id="color-three"></div>
+                    <div class="hex-value" id="hex-value-three"></div>
+                </div>
+                <div class="column" id="column-four">
+                    <div class="color-column" id="color-four"></div>
+                    <div class="hex-value" id="hex-value-four"></div>
+                </div>
+                <div class="column" id="column-five">
+                    <div class="color-column" id="color-five"></div>
+                    <div class="hex-value" id="hex-value-five"></div>
+                </div>
+            </main>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
+ 
